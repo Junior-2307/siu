@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <!-- PASO 1: permite que el navegador use el ancho real del celular. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video y guía | Recicla Consciente</title>
+  <!-- PASO 2: conectar este HTML con el archivo CSS compartido. -->
+  <link rel="stylesheet" href="css/estilos.css">
+  <!-- Este icono aparece en la pestaña del navegador. -->
+  <link rel="icon" type="image/svg+xml" href="iconos/favicon.svg">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<!-- PASO 3: este header permanece visible con position: sticky en CSS. -->
+<header class="cabecera">
+  <div class="contenedor barra">
+    <a class="marca" href="index.html"><img src="imagenes/logo.png" alt="" width="42" height="42">Recicla Consciente</a>
+    <!-- PASO 4: la lista principal se ordena horizontalmente con Flexbox. -->
+    <nav aria-label="Navegación principal">
+      <ul class="menu">
+        <li><a href="index.html#inicio">Inicio</a></li>
+        <li><a href="index.html#nosotros">Nosotros</a></li>
+        <li>
+          <!-- details abre el submenú con clic, Enter o toque; no necesita JS. -->
+          <details class="desplegable">
+            <summary>Resolver</summary>
+            <!-- Esta lista es el menú vertical desplegable. -->
+            <ul class="submenu"><li><a href="index.html#productos">HU01 · Productos</a></li><li><a href="index.html#puntos">HU02 · Puntos de reciclaje</a></li><li><a href="index.html#consumo">HU03 · Consumo consciente</a></li></ul>
+          </details>
+        </li>
+        
+        
+        <li><a href="recursos.html">Video y guía</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido" class="seccion contenedor"><p class="etiqueta">Aprender para actuar · ODS 12</p><h1>Primero comprende.<br><em>Después, elige tu acción.</em></h1><p class="intro">Una guía para conectar el reciclaje y el consumo responsable con nuestra propuesta.</p><section class="dos-columnas seccion-corta" aria-labelledby="video-titulo"><div>
+<!-- PASO 9: URL embed y enlace alternativo apuntan al mismo video. -->
+<iframe class="video" src="https://www.youtube.com/embed/MCKH5xk8X-g" title="Los Objetivos de Desarrollo Sostenible: qué son y cómo alcanzarlos" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+<p class="nota">Crédito: UNESCO Etxea / Centro UNESCO del País Vasco. “Los Objetivos de Desarrollo Sostenible: qué son y cómo alcanzarlos”. Video educativo general de los ODS, no una demostración de Recicla Consciente.</p><a href="https://www.youtube.com/watch?v=MCKH5xk8X-g" target="_blank" rel="noopener noreferrer">Abrir el mismo video en YouTube ↗</a><p class="nota">Requiere Internet. Si YouTube bloquea la inserción o no carga, utiliza el enlace alternativo.</p></div><div><h2 id="video-titulo">Tres acciones relacionadas con el ODS 12.</h2><p>El ODS 12 busca modalidades de consumo y producción sostenibles. Nuestra propuesta lo conecta con decisiones cotidianas:</p><ol class="lista-guia"><li><strong>Conocer:</strong> identifica un producto, su material y cómo prepararlo para reciclar.</li><li><strong>Encontrar:</strong> consulta un punto que acepte ese material antes de planificar la entrega.</li><li><strong>Reducir:</strong> prueba una alternativa al consumo de un envase de un solo uso.</li></ol><a class="boton" href="index.html#productos">Probar el recorrido</a><p><a href="https://www.un.org/sustainabledevelopment/es/sustainable-consumption-production/" target="_blank" rel="noopener noreferrer">Fuente: Naciones Unidas, Objetivo 12 ↗</a></p></div></section>
+<section class="limites tarjeta"><h2>Qué puedes probar en esta web</h2><p>Filtros por material, fichas desplegables, entradas de búsqueda guiada, selección de una alternativa y formularios con validación del navegador.</p><p>Las búsquedas muestran casos fijos; los puntos no existen. Los registros, las elecciones y el progreso no se guardan. No hay geolocalización, cálculo de distancias, correo, base de datos ni JavaScript.</p><div class="acciones"><a href="index.html#puntos">Explorar HU02 →</a><a href="index.html#consumo">Explorar HU03 →</a><a href="index.html">Volver al inicio</a></div></section></main>
+<!-- PASO FINAL: pie compartido por las páginas del sitio. -->
+<footer class="pie">
+  <div class="contenedor">
+    <p><strong>Recicla Consciente</strong> · ODS 12 · Producción y consumo responsables</p>
+    <p>Contacto de ejemplo: contacto@reciclaconsciente.com</p>
+    <nav class="redes" aria-label="Redes sociales de referencia">
+      <!-- Son páginas generales de las redes; reemplazar por cuentas del proyecto. -->
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><img src="iconos/facebook.svg" alt="" width="24" height="24">Facebook</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><img src="iconos/instagram.svg" alt="" width="24" height="24">Instagram</a>
+      <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><img src="iconos/youtube.svg" alt="" width="24" height="24">YouTube</a>
+    </nav>
+    <p>© 2026 Recicla Consciente · Grupo 3 · Simulación educativa · <a href="FUENTES.txt">Créditos de recursos</a></p>
+  </div>
+</footer>
+</body>
+</html>

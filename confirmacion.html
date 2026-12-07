@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <!-- PASO 1: permite que el navegador use el ancho real del celular. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Siguiente paso | Recicla Consciente</title>
+  <!-- PASO 2: conectar este HTML con el archivo CSS compartido. -->
+  <link rel="stylesheet" href="css/estilos.css">
+  <!-- Este icono aparece en la pestaña del navegador. -->
+  <link rel="icon" type="image/svg+xml" href="iconos/favicon.svg">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<!-- PASO 3: este header permanece visible con position: sticky en CSS. -->
+<header class="cabecera">
+  <div class="contenedor barra">
+    <a class="marca" href="index.html"><img src="imagenes/logo.png" alt="" width="42" height="42">Recicla Consciente</a>
+    <!-- PASO 4: la lista principal se ordena horizontalmente con Flexbox. -->
+    <nav aria-label="Navegación principal">
+      <ul class="menu">
+        <li><a href="index.html#inicio">Inicio</a></li>
+        <li><a href="index.html#nosotros">Nosotros</a></li>
+        <li>
+          <!-- details abre el submenú con clic, Enter o toque; no necesita JS. -->
+          <details class="desplegable">
+            <summary>Resolver</summary>
+            <!-- Esta lista es el menú vertical desplegable. -->
+            <ul class="submenu"><li><a href="index.html#productos">HU01 · Productos</a></li><li><a href="index.html#puntos">HU02 · Puntos de reciclaje</a></li><li><a href="index.html#consumo">HU03 · Consumo consciente</a></li></ul>
+          </details>
+        </li>
+        
+        
+        <li><a href="recursos.html">Video y guía</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido" class="seccion contenedor confirmacion"><span class="sello" aria-hidden="true">✓</span><p class="etiqueta">Recorrido de prueba completado</p><h1>Ya conoces el siguiente paso.</h1><p class="intro">Llegaste a la confirmación de la simulación.</p><div class="tarjeta"><h2>¿Qué ocurriría en una versión real?</h2><p>El equipo revisaría la consulta y orientaría al usuario según su necesidad: reciclar un producto, encontrar un punto o reducir su consumo.</p><p class="aviso">Esta es una pantalla fija: no se recibió ni se guardó tu mensaje. No se enviaron correos y tus datos de prueba no se incluyen en la dirección de la página.</p><p>Tu selección anterior no se transfiere a esta pantalla. Puedes volver y probar cualquiera de las tres HU.</p></div><div class="acciones"><a class="boton" href="index.html#productos">Volver a los productos</a><a class="boton secundario" href="index.html#contacto">Volver al formulario</a><a href="index.html#consumo">Probar consumo consciente →</a></div></main>
+<!-- PASO FINAL: pie compartido por las páginas del sitio. -->
+<footer class="pie">
+  <div class="contenedor">
+    <p><strong>Recicla Consciente</strong> · ODS 12 · Producción y consumo responsables</p>
+    <p>Contacto de ejemplo: contacto@reciclaconsciente.com</p>
+    <nav class="redes" aria-label="Redes sociales de referencia">
+      <!-- Son páginas generales de las redes; reemplazar por cuentas del proyecto. -->
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><img src="iconos/facebook.svg" alt="" width="24" height="24">Facebook</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><img src="iconos/instagram.svg" alt="" width="24" height="24">Instagram</a>
+      <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><img src="iconos/youtube.svg" alt="" width="24" height="24">YouTube</a>
+    </nav>
+    <p>© 2026 Recicla Consciente · Grupo 3 · Simulación educativa · <a href="FUENTES.txt">Créditos de recursos</a></p>
+  </div>
+</footer>
+</body>
+</html>
